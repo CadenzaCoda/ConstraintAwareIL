@@ -18,7 +18,7 @@ import skimage
 from tqdm import tqdm
 
 
-DEBUG = False
+DEBUG = True
 
 
 def rgb_to_display_surface(rgb, display_size):
